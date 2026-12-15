@@ -2,7 +2,7 @@
 
 I'm a **backend-focused full-stack engineer** with more than two years of experience building production systems for healthcare, payments, and bookings. I work with Node.js, TypeScript, MongoDB, and Redis to build secure APIs and event-driven workflows.
 
-[Portfolio](https://avanishporwal.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/avanish-porwal-475406281/) · [Email](mailto:avanishporwal01@gmail.com)· [Codolio](https://codolio.com/profile/avnishdev)
+[Portfolio](https://avanishporwal.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/avanish-porwal-475406281/) · [Email](mailto:avanishporwal01@gmail.com) · [Codolio](https://codolio.com/profile/avnishdev)
 
 ## Experience
 
